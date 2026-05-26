@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550892249267",
+    "project_id": "apitutorial-93cc2",
+    "storage_bucket": "apitutorial-93cc2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550892249267:android:2d91fad90c938f6a3110c6",
+        "android_client_info": {
+          "package_name": "com.example.farmer_eats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuipBvaM-fsf0690ANwnTuMP-VWStcTyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
